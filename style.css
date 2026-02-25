@@ -1,0 +1,100 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    gap:10px;
+    background-color: #f2f4f7;
+}
+
+.facebook {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-bottom: 20px;
+    min-height: 2px;
+    color: blue;
+    font-size: 70px;
+}
+
+.box {
+    background-color: white;
+    width: 380px;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px #0000001a, 0 8px 16px #0000001a;
+
+}
+
+.h1 {
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: blue;
+    text align:center;
+    background-color; grey
+}
+
+.hen {
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+input {
+    width: 330px;
+    height: 55px;
+    border-radius: 6px;
+    border: 1px solid grey;
+    padding-left: 10px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.login {
+    background-color: #0866ff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 48px;
+    width: 332px;
+    padding: 0 16px;
+}
+
+a {
+   color: #0866ff;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer; 
+}
+
+.createnewaccount {
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    line-height: 48px;
+    padding: 0 16px;
+    background-color: #42b72a;
+    color: #fff;
+
+}
+
+.omg {
+    color: black
+    ;
+}
+
+.jio{
+    color: black;
+
+}
